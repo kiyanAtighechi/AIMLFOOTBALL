@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+.idea/
+data/
+checkpoints/
+*.pkl
+.DS_Store
